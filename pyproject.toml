@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "Minimal In-Memory Todo CLI Application"
+authors = [{name = "Todo App Team", email = "todo@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+todo = "src.cli.todo_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
